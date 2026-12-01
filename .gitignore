@@ -103,3 +103,4 @@ uploads/
 storage/
 .prettier
 .DS_Store
+**/.DS_Store
