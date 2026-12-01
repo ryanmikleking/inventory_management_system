@@ -103,5 +103,8 @@ uploads/
 storage/
 .prettier
 .DS_Store
+<<<<<<< HEAD
 **/.DS_Store
 docker-compose.yml
+=======
+>>>>>>> e87268d (Bug Fix: Fixed the controlled input for the purchase order input)
