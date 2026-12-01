@@ -16,7 +16,7 @@ const UserInputTop = ({ inputData, handleInputChange, handleFileChange }) => {
       <input
         type="text"
         id="purchaseOrder"
-        name="purchaseOrder"
+        name="purchase_order"
         maxLength="30"
         placeholder="purchase order #"
         value={inputData.purchase_order ?? ""}
