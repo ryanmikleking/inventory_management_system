@@ -102,3 +102,4 @@ pids/
 uploads/
 storage/
 .prettier
+.DS_Store
